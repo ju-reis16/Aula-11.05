@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Exercício de autenticação JWT</h1>
+
+        <button id="logout-btn">
+            Sair
+        </button>
+    </header>
+
+    <article class="container">
+
+        <h2>Parabéns</h2>
+        <h3>Você acertou o login</h3>
+
+        <img
+            src="grupo.png"
+            alt="Grupo"
+            class="grupo-img"
+        >
+
+        <p>
+            Projeto utilizando autenticação JWT.
+        </p>
+
+    </article>
+
+    <footer class="footer">
+        <p>@ Desenvolvido por Júlia Reis</p>
+    </footer>
+
+<script>
+
+    const logoutBtn =
+        document.getElementById('logout-btn');
+
+    logoutBtn.addEventListener('click', () => {
+
+        // remove token
+        localStorage.removeItem('jwt-token');
+
+        // volta para login
+        window.location.href = "/";
+
+    });
+
+</script>
+</body>
+</html>
